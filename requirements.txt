@@ -1,1 +1,5 @@
-These are the requirements
+streamlit
+Pillow
+numpy
+tensorflow
+scikit-learn
